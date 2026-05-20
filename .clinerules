@@ -1,0 +1,15 @@
+# CF Pages Preview
+
+Trigger this workflow for: “deploy to CF Pages”, “Cloudflare Pages preview”, “send this frontend demo to colleagues”, “generate online preview link”.
+
+Follow `cf-pages-preview/SKILL.md`.
+
+Minimum checklist:
+
+1. Identify project type and publish directory.
+2. Run build if needed.
+3. Scan for secrets and private files.
+4. Check Wrangler and Cloudflare login: `npx wrangler whoami`.
+5. Deploy with `npx wrangler pages deploy <publish-dir> --project-name <name>` only when account, network, build, and safety checks pass.
+6. If no Cloudflare account or Cloudflare is unreachable, provide a build artifact and fallback hosting options.
+

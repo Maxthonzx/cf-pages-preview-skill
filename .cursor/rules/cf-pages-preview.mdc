@@ -1,0 +1,17 @@
+---
+description: Deploy frontend demos to Cloudflare Pages preview links with account, network, build, and security checks.
+globs:
+  - "**/*"
+alwaysApply: false
+---
+
+When the user asks to deploy a frontend demo, HTML prototype, static site, H5 page, activity page, or shareable preview to Cloudflare Pages / CF Pages, follow `cf-pages-preview/SKILL.md`.
+
+Important:
+
+- Build and verify the publish directory before deployment.
+- Scan for `.env`, API keys, tokens, cookies, logs, databases, `node_modules`, caches, and private data.
+- Check `npx wrangler whoami` before deployment.
+- If the user has no Cloudflare account, explain that Cloudflare Pages requires an account and suggest Free plan registration or an alternate hosting provider.
+- If Cloudflare Dashboard, Wrangler auth, Cloudflare API, or `.pages.dev` is unreachable, explain likely network/ISP/company-proxy/regional causes and offer fallback hosting.
+

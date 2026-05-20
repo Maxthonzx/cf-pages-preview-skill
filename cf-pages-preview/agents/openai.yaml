@@ -1,0 +1,5 @@
+interface:
+  display_name: "CF Pages Preview"
+  short_description: "Build, preflight-check, and deploy frontend demos to Cloudflare Pages."
+  default_prompt: "Deploy this frontend demo to Cloudflare Pages and return a safe preview link."
+

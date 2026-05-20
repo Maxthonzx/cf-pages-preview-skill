@@ -1,0 +1,12 @@
+# CF Pages Preview
+
+Use `cf-pages-preview/SKILL.md` when the user asks to publish a frontend demo or static site to Cloudflare Pages, CF Pages, or a shareable preview URL.
+
+Rules:
+
+- Never deploy before build and sensitive-file checks.
+- Never upload the whole repository unless it is intentionally the static publish directory.
+- Check Cloudflare account/login with `npx wrangler whoami`.
+- If the user has no Cloudflare account, ask them to register/login or choose another platform.
+- For China mainland or company networks, warn that Cloudflare Dashboard/API/`.pages.dev` may be unreachable or unstable; diagnose first and provide alternatives.
+
